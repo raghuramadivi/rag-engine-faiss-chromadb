@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-openai
+langchain-community
+langserve
+fastapi
+uvicorn
+streamlit
+python-dotenv
+openai
+bs4
+pypdf
+chromadb
+faiss-cpu
